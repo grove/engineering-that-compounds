@@ -44,6 +44,8 @@ Read in order, or choose the question closest to your work. Each essay can stand
 21. **[Engineering by exception](./essays/engineering-by-exception.md)** — Decide which interventions should disappear, which need better machinery and which remain useful human decisions.
 22. **[When the farm studies the factory](./essays/when-the-farm-studies-the-factory.md)** — Follow an investigation that can improve delivery or cancel unnecessary work, then test what its method contributes to the next investigation.
 
+23. **[The strategic engineering capability catalogue](./essays/the-strategic-engineering-capability-catalogue.md)** — Eleven capabilities to consider when valuable work remains impractical, and how to choose investments by the opportunities they open.
+
 ## Website and audio
 
 GitHub Pages address: [grove.github.io/engineering-that-compounds](https://grove.github.io/engineering-that-compounds/).
