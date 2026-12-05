@@ -76,6 +76,10 @@ Exercises only take you so far. Real production brings fuzzy specs, impatient us
 
 Apprenticeship needs a ramp into real ownership: start by owning retry behavior for one noncritical worker, with a senior explicitly backing them up outside the agreed boundary. Let the learner watch the rollout, field an operator's question, and repair the first assumption that breaks live. That is worlds apart from dropping a junior into a tangled legacy service alone and calling panic "growth." Keep them close to users and operators, too. You can get very good at debugging retry loops without ever noticing that the operation should never have been automated.
 
+Try following one of those tickets beyond the merge. A junior who has investigated duplicate delivery with a mentor could later predict what happens when a worker loses its reply after an external side effect. The new problem should not come with a reminder about the original lesson. Ask what they would inspect, which observation would distinguish the explanations, and when they need help. If the mentor has to supply the crucial question again, that is useful feedback about the practice, not a reason to rank the learner.
+
+[Software Engineering for the AI Age](https://github.com/grove/software-engineering-for-the-ai-age) develops this approach through a fictional engineer's first year. Its [reader review guide](https://github.com/grove/software-engineering-for-the-ai-age/blob/main/reader-review.md) is a proposed way to study whether a learning experience changes reasoning on unfamiliar work. A fresh-agent trial of the same repository asks a different question: whether its instructions and evidence help a new session do useful work. [Adaptive Agentic Software Engineering](https://github.com/grove/adaptive-agentic-software-engineering/blob/main/research/README.md) describes that kind of comparison. Neither result establishes the other, and both matter if we are investing in the long-term ability of a team to engineer.
+
 ## Consuming your own future
 
 Behind all of this sits a hard economic fact: a company can get measurably faster this year while liquidating its future supply of senior engineers.

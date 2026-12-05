@@ -84,6 +84,10 @@ These are separate claims. The examples might help build a migration check while
 
 Do not infer compounding from the fact that the second task finished sooner. It may simply have been easier. Show what the earlier investment enabled, include its maintenance and adaptation costs, and ask a colleague to try the new capability without its author's help.
 
+The export example also suggests a useful test of the connection between farm and factory. If an investigation changes which records a customer expects, someone must be authorized to settle that meaning before the factory changes its acceptance checks. The factory needs the current decision, work that depends on it, and evidence that remains valid. A pause or a new agent session must not bring the superseded definition back into use.
+
+[Self-Steering Software Engineering](https://github.com/grove/self-steering-software-engineering) examines how an engineering system can notice a need to change its technical direction. [Adaptive Agentic Software Engineering](https://github.com/grove/adaptive-agentic-software-engineering) gives a delivery owner a way to recover an outcome and its remaining obligations. [Adaptive Value Creation](https://github.com/grove/adaptive-value-creation) asks how a finding reaches the decision owner outside engineering and affects the work of other disciplines. Those are complementary questions about the arrangement, not three extra workflows. Follow the resulting decision and observe whether the next export change needs less clarification without weakening the service's guarantees. If analytics or support now spends more effort reconciling the new meaning, include that cost.
+
 ## Keep the investigation open to correction
 
 When the next export change reaches the factory, watch where the work goes. The specialist may spend less time explaining definitions while another engineer spends more time finding the right example. The new product screen may remove the report request but generate support questions. Those consequences belong to the same investigation.
